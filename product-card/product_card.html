@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Online Bookstore</title>
+    <link rel="stylesheet" href="product_card.css">
+    <script src="product_card.js"></script>
+</head>
+
+<body>
+    
+    <div id="websiteheading">
+        <h1 id="mainheading">ONLINE BOOKSTORE</h1>
+    </div>
+    <div id="navbar">
+
+    <div id="navleft">
+        <p>🏠 Home</p>
+        <p>📚 Categories</p>
+        <p>🔥 Best Sellers</p>
+        <p>📞 Contact</p>
+    </div>
+
+    <div id="navright">
+        <input type="text" placeholder="Search Books">
+        <button id="searchbutton" onclick="searchbook()">Search</button>
+    </div>
+
+</div>
+
+
+<div id="categorysection">
+
+    <h2>Book Categories</h2>
+
+    <div id="categorycontainer">
+
+        <div class="categorybox">
+            Fantasy
+        </div>
+
+        <div class="categorybox">
+            Mystery
+        </div>
+
+        <div class="categorybox">
+            Adventure
+        </div>
+
+        <div class="categorybox">
+            Fiction
+        </div>
+
+    </div>
+
+</div>
+
+    <div id="bestsellerbox">
+        <h1 id="bestsellerheading">
+             BEST SELLERS 
+        </h1>
+    </div>
+
+    <div id="bookcontainer">
+
+        <div class="bookcard">
+            
+
+            <img src="OIP (1).webp" class="bookimage">
+
+            <h2>Percy Jackson</h2>
+
+            <p class="author">
+                Rick Riordan
+            </p>
+
+            <p class="price">
+                ₹399
+            </p>
+            <button id="percyjacksonbuynow" onclick="changeText()">BUY NOW</button>
+            <button class="heartbutton" id="heart5" onclick="wishlist5()">🤍</button>
+
+        </div>
+
+        <!-- Book 2 -->
+        <div class="bookcard">
+             
+
+            <img src="OIP (2).webp" class="bookimage">
+
+            <h2>Harry Potter</h2>
+
+            <p class="author">
+                J.K. Rowling
+            </p>
+
+            <p class="price">
+                ₹499
+            </p>
+            <button id="harrypotterbuynow" onclick="harrypotterstock()">BUY NOW</button>
+            <button class="heartbutton" id="heart4" onclick="wishlist4()">🤍</button>
+
+        </div>
+
+        <!-- Book 3 -->
+        <div class="bookcard">
+
+            <img src="OIP.webp" class="bookimage">
+
+            <h2>Wings of Fire</h2>
+
+            <p class="author">
+                Tui T. Sutherland
+            </p>
+
+            <p class="price">
+                ₹349
+            </p>
+             <button id="wingsoffirebuynow" onclick="wingsoffirestock()">BUY NOW</button>
+             <button class="heartbutton" id="heart3" onclick="wishlist3()">🤍</button>
+
+        </div>
+        </div>
+        <div id="newarrivalheading">
+    <h1>📖 NEW ARRIVALS</h1>
+</div>
+
+<div id="bookcontainer">
+
+    <div class="bookcard">
+
+        <img src="OIP (3).webp" class="bookimage">
+
+        <h2>The House Of Hades</h2>
+
+        <p class="author">
+            Rick Riordan
+        </p>
+
+        <p class="price">
+            ₹429
+        </p>
+
+        <button id="house" onclick="house2()">BUY NOW</button>
+        <button class="heartbutton" id="heart2" onclick="wishlist2()">🤍</button>
+
+    </div>
+
+    <div class="bookcard">
+
+        <img src="keeper-of-the-lost-cities-9781442445949_hr.jpg" class="bookimage">
+
+        <h2>Keeper Of The Lost Cities</h2>
+
+        <p class="author">
+            Shannon Messenger
+        </p>
+
+        <p class="price">
+            ₹549
+        </p>
+
+        <button id="ok" onclick="okok()">BUY NOW</button>
+        <button class="heartbutton" id="heart1" onclick="wishlist1()">🤍</button>
+
+    </div>
+
+</div>
+
+    </div>
+    <div id="contactsection">
+
+    <h2>Contact Us</h2>
+
+    <p>📧 Email: support@onlinebookstore.com</p>
+
+    <p>📞 Phone: +91 9876543210</p>
+
+    <p>🌐 Official Website: www.onlinebookstore.com</p>
+
+    <p>📍 Address: New Delhi, India</p>
+
+    <br>
+
+    <p id="smalltext">
+        © 2026 Online Bookstore | All Rights Reserved
+    </p>
+
+</div>
+
+
+</body>
+
+</html>

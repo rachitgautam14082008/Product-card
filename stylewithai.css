@@ -1,0 +1,138 @@
+
+
+body{
+    background-color: #0b1730;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+
+#portfoliodiv{
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+   
+}
+
+
+#introductiondiv{
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 60px;
+
+    background-color: #111827;
+
+    margin: 30px;
+
+    padding: 60px;
+
+    border-radius: 25px;
+
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.5);
+}
+
+
+#profilepic{
+    width: 220px;
+
+    height: 220px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    border: 5px solid #60a5fa;
+
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.5);
+}
+
+
+#textintro h1{
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+#textintro p{
+    font-size: 24px;
+    color: lightgray;
+    margin-top: 10px;
+}
+
+
+#container{
+    display: flex;
+
+    flex-wrap: wrap;
+
+    justify-content: center;
+
+    gap: 35px;
+
+    padding: 40px;
+
+    max-width: 1300px;
+
+    margin: auto;
+}
+
+
+.box{
+    background-color: #1e293b;
+
+    width: 450px;
+
+    min-height: 250px;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    border: 2px solid #334155;
+
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.4);
+}
+
+
+h2{
+    text-align: center;
+    color: #60a5fa;
+    margin-bottom: 20px;
+    font-size: 35px;
+}
+
+
+p, li{
+    font-size: 20px;
+    line-height: 1.8;
+}
+
+ul{
+    padding-left: 20px;
+}
+#bottomdiv{
+    background-color: #020617;
+
+    width: 100%;
+
+    margin-top: 70px;
+
+    padding: 35px;
+
+    text-align: center;
+
+    color: lightgray;
+}
+
+#bottomdiv p{
+    margin: 8px;
+}
+
+#smalltext{
+    font-size: 14px;
+
+    color: gray;
+}
